@@ -1,0 +1,6 @@
+{
+  "name": "山陰旅遊生存",
+  "description": "日本山陰地區 10天9夜 離線旅遊生存指南 APP，包含完整每日日程、複製一鍵貼、與全螢幕大字日文求生字卡！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
